@@ -1,0 +1,25 @@
+games/hooflight/3d/THREE-LICENSE.txt
+  s_7630b9c57b27f5::t_27ce8d61446f08 1-21
+games/hooflight/3d/hooflight.js
+  s_7630b9c57b27f5::t_ccb2155b24b638 1-4805
+games/hooflight/3d/interface.css
+  s_7630b9c57b27f5::t_4541327c5f2732 1-145
+games/hooflight/index.html
+  s_7630b9c57b27f5::t_beb494da2dd124 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "af37d1e8d8be22888b7b5cd14ea309477cb222c5",
+  "prompts": {},
+  "sessions": {
+    "s_7630b9c57b27f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235df-ef69-7ad2-b4c9-673b9a2168af",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "wangjipeng01 <wangjipeng01@zhuanzhuan.com>"
+    }
+  }
+}
